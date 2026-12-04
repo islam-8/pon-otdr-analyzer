@@ -1,0 +1,47 @@
+{
+  "name": "macrobend_feeder",
+  "description": "A tight cable bend in the feeder, 3.6 km from the ODF. It costs 0.55 dB at 1550 nm and about 1.1 dB at 1625 nm but almost nothing at 1310 nm: the wavelength signature that separates a bend from a splice.",
+  "design": "../designs/gpon_odn.json",
+  "modifications": [
+    {
+      "op": "add_event",
+      "span": "FEEDER",
+      "event": {
+        "name": "BEND-X",
+        "kind": "bend",
+        "position_m": 4600.0,
+        "loss_db": 0.55,
+        "bend_decade_nm": 250.0
+      }
+    }
+  ],
+  "acquisitions": [
+    {
+      "wavelength_nm": 1310.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 2101
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 2102
+    },
+    {
+      "wavelength_nm": 1625.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 2103
+    }
+  ],
+  "expected": {
+    "verdict": "FAIL",
+    "codes": [
+      "MACROBEND"
+    ]
+  }
+}

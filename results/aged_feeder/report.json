@@ -1,0 +1,963 @@
+{
+  "design": "GPON-ODN-FTTH-Demo",
+  "wavelengths_nm": [
+    1310.0,
+    1550.0
+  ],
+  "verdict": "FAIL",
+  "counts": {
+    "INFO": 0,
+    "WARN": 0,
+    "FAIL": 2
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "code": "ATTENUATION",
+      "message": "4 of 4 checked fibre section(s) exceed the 0.40 dB/km limit (1,192 to 8,356 m); worst 0.460 dB/km at 1,192 to 2,846 m",
+      "wavelength_nm": 1310.0,
+      "element": "",
+      "position_m": 2019.0,
+      "location": "2,019 m (FEEDER +1,019 m)",
+      "measured": 0.46,
+      "expected": null,
+      "limit": 0.4
+    },
+    {
+      "severity": "FAIL",
+      "code": "ATTENUATION",
+      "message": "4 of 4 checked fibre section(s) exceed the 0.26 dB/km limit (1,192 to 8,354 m); worst 0.271 dB/km at 1,192 to 2,850 m",
+      "wavelength_nm": 1550.0,
+      "element": "",
+      "position_m": 2021.0,
+      "location": "2,021 m (FEEDER +1,021 m)",
+      "measured": 0.271,
+      "expected": null,
+      "limit": 0.26
+    }
+  ],
+  "events": [
+    {
+      "wavelength_nm": 1310.0,
+      "element": "ODF-OLT",
+      "expected_position_m": 1000.0,
+      "measured_position_m": 999.9,
+      "expected_loss_db": 0.25,
+      "measured_loss_db": 0.226,
+      "expected_reflectance_db": -58.0,
+      "measured_reflectance_db": -58.0,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "element": "SPLICE-1",
+      "expected_position_m": 2850.0,
+      "measured_position_m": 2848.8,
+      "expected_loss_db": 0.06,
+      "measured_loss_db": 0.06,
+      "expected_reflectance_db": null,
+      "measured_reflectance_db": null,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "element": "CONN-MH2",
+      "expected_position_m": 4700.0,
+      "measured_position_m": 4699.9,
+      "expected_loss_db": 0.25,
+      "measured_loss_db": 0.249,
+      "expected_reflectance_db": -55.0,
+      "measured_reflectance_db": -55.1,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "element": "SPLICE-3",
+      "expected_position_m": 6550.0,
+      "measured_position_m": 6551.8,
+      "expected_loss_db": 0.07,
+      "measured_loss_db": 0.07,
+      "expected_reflectance_db": null,
+      "measured_reflectance_db": null,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "element": "FDH-IN + SPL-1",
+      "expected_position_m": 8400.0,
+      "measured_position_m": 8400.0,
+      "expected_loss_db": 7.019,
+      "measured_loss_db": 7.025,
+      "expected_reflectance_db": -57.0,
+      "measured_reflectance_db": -57.1,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "element": "DIST-1-end",
+      "expected_position_m": 9200.0,
+      "measured_position_m": 9200.0,
+      "expected_loss_db": 0.488,
+      "measured_loss_db": 0.477,
+      "expected_reflectance_db": -52.0,
+      "measured_reflectance_db": -52.1,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "element": "DIST-2-end",
+      "expected_position_m": 10050.0,
+      "measured_position_m": 10050.0,
+      "expected_loss_db": 0.564,
+      "measured_loss_db": 0.544,
+      "expected_reflectance_db": -58.0,
+      "measured_reflectance_db": -58.0,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "element": "DIST-3-end",
+      "expected_position_m": 10900.0,
+      "measured_position_m": 10900.0,
+      "expected_loss_db": 0.895,
+      "measured_loss_db": 0.863,
+      "expected_reflectance_db": -50.0,
+      "measured_reflectance_db": -50.0,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "element": "DIST-4-end",
+      "expected_position_m": 11700.0,
+      "measured_position_m": 11699.9,
+      "expected_loss_db": 1.265,
+      "measured_loss_db": 1.25,
+      "expected_reflectance_db": -56.0,
+      "measured_reflectance_db": -56.0,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "element": "SPLICE-D5",
+      "expected_position_m": 12100.0,
+      "measured_position_m": 12102.8,
+      "expected_loss_db": 0.09,
+      "measured_loss_db": 0.09,
+      "expected_reflectance_db": null,
+      "measured_reflectance_db": null,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "element": "DIST-5-end",
+      "expected_position_m": 12700.0,
+      "measured_position_m": 12699.7,
+      "expected_loss_db": null,
+      "measured_loss_db": null,
+      "expected_reflectance_db": -47.0,
+      "measured_reflectance_db": -47.0,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "element": "SPLICE-D2",
+      "expected_position_m": 9600.0,
+      "measured_position_m": null,
+      "expected_loss_db": 0.018,
+      "measured_loss_db": null,
+      "expected_reflectance_db": null,
+      "measured_reflectance_db": null,
+      "saturated": false,
+      "status": "NOT RESOLVED"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "element": "SPLICE-D3",
+      "expected_position_m": 10400.0,
+      "measured_position_m": null,
+      "expected_loss_db": 0.023,
+      "measured_loss_db": null,
+      "expected_reflectance_db": null,
+      "measured_reflectance_db": null,
+      "saturated": false,
+      "status": "NOT RESOLVED"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "element": "SPLICE-D4",
+      "expected_position_m": 11300.0,
+      "measured_position_m": null,
+      "expected_loss_db": 0.026,
+      "measured_loss_db": null,
+      "expected_reflectance_db": null,
+      "measured_reflectance_db": null,
+      "saturated": false,
+      "status": "NOT RESOLVED"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "element": "ODF-OLT",
+      "expected_position_m": 1000.0,
+      "measured_position_m": 999.9,
+      "expected_loss_db": 0.25,
+      "measured_loss_db": 0.227,
+      "expected_reflectance_db": -58.0,
+      "measured_reflectance_db": -58.0,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "element": "SPLICE-1",
+      "expected_position_m": 2850.0,
+      "measured_position_m": 2851.3,
+      "expected_loss_db": 0.06,
+      "measured_loss_db": 0.059,
+      "expected_reflectance_db": null,
+      "measured_reflectance_db": null,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "element": "CONN-MH2",
+      "expected_position_m": 4700.0,
+      "measured_position_m": 4699.9,
+      "expected_loss_db": 0.25,
+      "measured_loss_db": 0.25,
+      "expected_reflectance_db": -55.0,
+      "measured_reflectance_db": -55.0,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "element": "SPLICE-3",
+      "expected_position_m": 6550.0,
+      "measured_position_m": 6548.8,
+      "expected_loss_db": 0.07,
+      "measured_loss_db": 0.07,
+      "expected_reflectance_db": null,
+      "measured_reflectance_db": null,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "element": "FDH-IN + SPL-1",
+      "expected_position_m": 8400.0,
+      "measured_position_m": 8399.9,
+      "expected_loss_db": 7.019,
+      "measured_loss_db": 7.018,
+      "expected_reflectance_db": -57.0,
+      "measured_reflectance_db": -57.0,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "element": "DIST-1-end",
+      "expected_position_m": 9200.0,
+      "measured_position_m": 9199.9,
+      "expected_loss_db": 0.488,
+      "measured_loss_db": 0.469,
+      "expected_reflectance_db": -52.0,
+      "measured_reflectance_db": -52.0,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "element": "DIST-2-end",
+      "expected_position_m": 10050.0,
+      "measured_position_m": 10050.0,
+      "expected_loss_db": 0.564,
+      "measured_loss_db": 0.543,
+      "expected_reflectance_db": -58.0,
+      "measured_reflectance_db": -58.0,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "element": "DIST-3-end",
+      "expected_position_m": 10900.0,
+      "measured_position_m": 10899.9,
+      "expected_loss_db": 0.895,
+      "measured_loss_db": 0.865,
+      "expected_reflectance_db": -50.0,
+      "measured_reflectance_db": -50.0,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "element": "DIST-4-end",
+      "expected_position_m": 11700.0,
+      "measured_position_m": 11699.9,
+      "expected_loss_db": 1.265,
+      "measured_loss_db": 1.252,
+      "expected_reflectance_db": -56.0,
+      "measured_reflectance_db": -56.0,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "element": "SPLICE-D5",
+      "expected_position_m": 12100.0,
+      "measured_position_m": 12099.8,
+      "expected_loss_db": 0.09,
+      "measured_loss_db": 0.084,
+      "expected_reflectance_db": null,
+      "measured_reflectance_db": null,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "element": "DIST-5-end",
+      "expected_position_m": 12700.0,
+      "measured_position_m": 12699.7,
+      "expected_loss_db": null,
+      "measured_loss_db": null,
+      "expected_reflectance_db": -47.0,
+      "measured_reflectance_db": -47.0,
+      "saturated": false,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "element": "SPLICE-D2",
+      "expected_position_m": 9600.0,
+      "measured_position_m": null,
+      "expected_loss_db": 0.018,
+      "measured_loss_db": null,
+      "expected_reflectance_db": null,
+      "measured_reflectance_db": null,
+      "saturated": false,
+      "status": "NOT RESOLVED"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "element": "SPLICE-D3",
+      "expected_position_m": 10400.0,
+      "measured_position_m": null,
+      "expected_loss_db": 0.023,
+      "measured_loss_db": null,
+      "expected_reflectance_db": null,
+      "measured_reflectance_db": null,
+      "saturated": false,
+      "status": "NOT RESOLVED"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "element": "SPLICE-D4",
+      "expected_position_m": 11300.0,
+      "measured_position_m": null,
+      "expected_loss_db": 0.026,
+      "measured_loss_db": null,
+      "expected_reflectance_db": null,
+      "measured_reflectance_db": null,
+      "saturated": false,
+      "status": "NOT RESOLVED"
+    }
+  ],
+  "odn_budget": [
+    {
+      "wavelength_nm": 1310.0,
+      "leaf": "DIST-1",
+      "nominal_db": 13.92,
+      "estimated_db": 14.78,
+      "class_max_db": 28.0,
+      "margin_db": 13.22,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "leaf": "DIST-2",
+      "nominal_db": 14.44,
+      "estimated_db": 15.3,
+      "class_max_db": 28.0,
+      "margin_db": 12.7,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "leaf": "DIST-3",
+      "nominal_db": 14.47,
+      "estimated_db": 15.33,
+      "class_max_db": 28.0,
+      "margin_db": 12.67,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "leaf": "DIST-4",
+      "nominal_db": 15.08,
+      "estimated_db": 15.94,
+      "class_max_db": 28.0,
+      "margin_db": 12.06,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1310.0,
+      "leaf": "DIST-5",
+      "nominal_db": 15.0,
+      "estimated_db": 15.86,
+      "class_max_db": 28.0,
+      "margin_db": 12.14,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "leaf": "DIST-1",
+      "nominal_db": 12.77,
+      "estimated_db": 13.27,
+      "class_max_db": 28.0,
+      "margin_db": 14.73,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "leaf": "DIST-2",
+      "nominal_db": 13.17,
+      "estimated_db": 13.67,
+      "class_max_db": 28.0,
+      "margin_db": 14.33,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "leaf": "DIST-3",
+      "nominal_db": 13.08,
+      "estimated_db": 13.58,
+      "class_max_db": 28.0,
+      "margin_db": 14.42,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "leaf": "DIST-4",
+      "nominal_db": 13.58,
+      "estimated_db": 14.08,
+      "class_max_db": 28.0,
+      "margin_db": 13.92,
+      "status": "PASS"
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "leaf": "DIST-5",
+      "nominal_db": 13.36,
+      "estimated_db": 13.85,
+      "class_max_db": 28.0,
+      "margin_db": 14.15,
+      "status": "PASS"
+    }
+  ],
+  "analysis": {
+    "1310": {
+      "label": "aged_feeder 1310 nm",
+      "wavelength_nm": 1310.0,
+      "pulse_width_ns": 1000.0,
+      "sample_spacing_m": 2.0,
+      "pulse_length_m": 102.1,
+      "noise_floor_db": -0.9,
+      "signal_end_m": 12884.0,
+      "median_attenuation_db_km": 0.4587,
+      "events": [
+        {
+          "position_m": 999.89,
+          "kind": "reflective",
+          "loss_db": 0.226,
+          "loss_sigma_db": 0.001,
+          "reflectance_db": -58.02,
+          "peak_height_db": 10.51,
+          "saturated": false,
+          "dead_zone_m": 194.0,
+          "cumulative_loss_db": 0.226,
+          "likely": "connector or mechanical splice"
+        },
+        {
+          "position_m": 2848.82,
+          "kind": "loss",
+          "loss_db": 0.06,
+          "loss_sigma_db": 0.001,
+          "reflectance_db": null,
+          "peak_height_db": null,
+          "saturated": false,
+          "dead_zone_m": 90.0,
+          "cumulative_loss_db": 1.136,
+          "likely": "fusion splice or bend"
+        },
+        {
+          "position_m": 4699.93,
+          "kind": "reflective",
+          "loss_db": 0.249,
+          "loss_sigma_db": 0.001,
+          "reflectance_db": -55.06,
+          "peak_height_db": 11.98,
+          "saturated": false,
+          "dead_zone_m": 194.0,
+          "cumulative_loss_db": 2.234,
+          "likely": "connector or mechanical splice"
+        },
+        {
+          "position_m": 6551.82,
+          "kind": "loss",
+          "loss_db": 0.07,
+          "loss_sigma_db": 0.001,
+          "reflectance_db": null,
+          "peak_height_db": null,
+          "saturated": false,
+          "dead_zone_m": 90.0,
+          "cumulative_loss_db": 3.155,
+          "likely": "fusion splice or bend"
+        },
+        {
+          "position_m": 8399.97,
+          "kind": "reflective",
+          "loss_db": 7.025,
+          "loss_sigma_db": 0.002,
+          "reflectance_db": -57.07,
+          "peak_height_db": 10.98,
+          "saturated": false,
+          "dead_zone_m": 194.0,
+          "cumulative_loss_db": 11.028,
+          "likely": "connector or mechanical splice"
+        },
+        {
+          "position_m": 9199.96,
+          "kind": "reflective",
+          "loss_db": 0.477,
+          "loss_sigma_db": 0.002,
+          "reflectance_db": -59.01,
+          "peak_height_db": 10.02,
+          "saturated": false,
+          "dead_zone_m": 194.0,
+          "cumulative_loss_db": 11.778,
+          "likely": "connector or mechanical splice"
+        },
+        {
+          "position_m": 10049.99,
+          "kind": "reflective",
+          "loss_db": 0.544,
+          "loss_sigma_db": 0.002,
+          "reflectance_db": -64.45,
+          "peak_height_db": 7.35,
+          "saturated": false,
+          "dead_zone_m": 194.0,
+          "cumulative_loss_db": 12.648,
+          "likely": "connector or mechanical splice"
+        },
+        {
+          "position_m": 10899.98,
+          "kind": "reflective",
+          "loss_db": 0.863,
+          "loss_sigma_db": 0.002,
+          "reflectance_db": -54.74,
+          "peak_height_db": 12.14,
+          "saturated": false,
+          "dead_zone_m": 194.0,
+          "cumulative_loss_db": 13.846,
+          "likely": "connector or mechanical splice"
+        },
+        {
+          "position_m": 11699.93,
+          "kind": "reflective",
+          "loss_db": 1.25,
+          "loss_sigma_db": 0.006,
+          "reflectance_db": -59.58,
+          "peak_height_db": 9.74,
+          "saturated": false,
+          "dead_zone_m": 194.0,
+          "cumulative_loss_db": 15.43,
+          "likely": "connector or mechanical splice"
+        },
+        {
+          "position_m": 12102.82,
+          "kind": "loss",
+          "loss_db": 0.09,
+          "loss_sigma_db": 0.004,
+          "reflectance_db": null,
+          "peak_height_db": null,
+          "saturated": false,
+          "dead_zone_m": 90.0,
+          "cumulative_loss_db": 15.66,
+          "likely": "fusion splice or bend"
+        },
+        {
+          "position_m": 12699.73,
+          "kind": "end",
+          "loss_db": null,
+          "loss_sigma_db": null,
+          "reflectance_db": -47.05,
+          "peak_height_db": 15.98,
+          "saturated": false,
+          "dead_zone_m": 104.0,
+          "cumulative_loss_db": 15.861,
+          "likely": "fibre end"
+        }
+      ],
+      "sections": [
+        {
+          "start_m": 382.0,
+          "end_m": 956.0,
+          "attenuation_db_km": 0.4188,
+          "sigma_db_km": 0.0035,
+          "n_samples": 274,
+          "reference_slope": false,
+          "level_start_db": 28.112
+        },
+        {
+          "start_m": 1192.0,
+          "end_m": 2846.0,
+          "attenuation_db_km": 0.4596,
+          "sigma_db_km": 0.0006,
+          "n_samples": 827,
+          "reference_slope": false,
+          "level_start_db": 27.538
+        },
+        {
+          "start_m": 2938.0,
+          "end_m": 4654.0,
+          "attenuation_db_km": 0.4588,
+          "sigma_db_km": 0.0006,
+          "n_samples": 859,
+          "reference_slope": false,
+          "level_start_db": 26.676
+        },
+        {
+          "start_m": 4892.0,
+          "end_m": 6550.0,
+          "attenuation_db_km": 0.4594,
+          "sigma_db_km": 0.0006,
+          "n_samples": 830,
+          "reference_slope": false,
+          "level_start_db": 25.53
+        },
+        {
+          "start_m": 6642.0,
+          "end_m": 8356.0,
+          "attenuation_db_km": 0.4587,
+          "sigma_db_km": 0.0006,
+          "n_samples": 858,
+          "reference_slope": false,
+          "level_start_db": 24.656
+        },
+        {
+          "start_m": 8592.0,
+          "end_m": 9158.0,
+          "attenuation_db_km": 0.3416,
+          "sigma_db_km": 0.0033,
+          "n_samples": 284,
+          "reference_slope": false,
+          "level_start_db": 16.759
+        },
+        {
+          "start_m": 9392.0,
+          "end_m": 10010.0,
+          "attenuation_db_km": 0.3827,
+          "sigma_db_km": 0.0031,
+          "n_samples": 310,
+          "reference_slope": false,
+          "level_start_db": 16.002
+        },
+        {
+          "start_m": 10242.0,
+          "end_m": 10854.0,
+          "attenuation_db_km": 0.3947,
+          "sigma_db_km": 0.0032,
+          "n_samples": 307,
+          "reference_slope": false,
+          "level_start_db": 15.13
+        },
+        {
+          "start_m": 11092.0,
+          "end_m": 11658.0,
+          "attenuation_db_km": 0.4166,
+          "sigma_db_km": 0.004,
+          "n_samples": 284,
+          "reference_slope": false,
+          "level_start_db": 13.927
+        },
+        {
+          "start_m": 11892.0,
+          "end_m": 12100.0,
+          "attenuation_db_km": 0.3474,
+          "sigma_db_km": 0.0203,
+          "n_samples": 105,
+          "reference_slope": false,
+          "level_start_db": 12.357
+        },
+        {
+          "start_m": 12192.0,
+          "end_m": 12650.0,
+          "attenuation_db_km": 0.3366,
+          "sigma_db_km": 0.0075,
+          "n_samples": 230,
+          "reference_slope": false,
+          "level_start_db": 12.163
+        }
+      ],
+      "warnings": []
+    },
+    "1550": {
+      "label": "aged_feeder 1550 nm",
+      "wavelength_nm": 1550.0,
+      "pulse_width_ns": 1000.0,
+      "sample_spacing_m": 2.0,
+      "pulse_length_m": 102.1,
+      "noise_floor_db": -0.96,
+      "signal_end_m": 12886.0,
+      "median_attenuation_db_km": 0.27,
+      "events": [
+        {
+          "position_m": 999.92,
+          "kind": "reflective",
+          "loss_db": 0.227,
+          "loss_sigma_db": 0.002,
+          "reflectance_db": -57.99,
+          "peak_height_db": 11.51,
+          "saturated": false,
+          "dead_zone_m": 194.0,
+          "cumulative_loss_db": 0.227,
+          "likely": "connector or mechanical splice"
+        },
+        {
+          "position_m": 2851.32,
+          "kind": "loss",
+          "loss_db": 0.059,
+          "loss_sigma_db": 0.001,
+          "reflectance_db": null,
+          "peak_height_db": null,
+          "saturated": false,
+          "dead_zone_m": 90.0,
+          "cumulative_loss_db": 0.788,
+          "likely": "fusion splice or bend"
+        },
+        {
+          "position_m": 4699.92,
+          "kind": "reflective",
+          "loss_db": 0.25,
+          "loss_sigma_db": 0.001,
+          "reflectance_db": -55.04,
+          "peak_height_db": 12.98,
+          "saturated": false,
+          "dead_zone_m": 194.0,
+          "cumulative_loss_db": 1.537,
+          "likely": "connector or mechanical splice"
+        },
+        {
+          "position_m": 6548.82,
+          "kind": "loss",
+          "loss_db": 0.07,
+          "loss_sigma_db": 0.001,
+          "reflectance_db": null,
+          "peak_height_db": null,
+          "saturated": false,
+          "dead_zone_m": 90.0,
+          "cumulative_loss_db": 2.107,
+          "likely": "fusion splice or bend"
+        },
+        {
+          "position_m": 8399.9,
+          "kind": "reflective",
+          "loss_db": 7.018,
+          "loss_sigma_db": 0.002,
+          "reflectance_db": -57.04,
+          "peak_height_db": 11.99,
+          "saturated": false,
+          "dead_zone_m": 194.0,
+          "cumulative_loss_db": 9.625,
+          "likely": "connector or mechanical splice"
+        },
+        {
+          "position_m": 9199.89,
+          "kind": "reflective",
+          "loss_db": 0.469,
+          "loss_sigma_db": 0.002,
+          "reflectance_db": -59.0,
+          "peak_height_db": 11.01,
+          "saturated": false,
+          "dead_zone_m": 194.0,
+          "cumulative_loss_db": 10.261,
+          "likely": "connector or mechanical splice"
+        },
+        {
+          "position_m": 10049.95,
+          "kind": "reflective",
+          "loss_db": 0.543,
+          "loss_sigma_db": 0.002,
+          "reflectance_db": -64.44,
+          "peak_height_db": 8.33,
+          "saturated": false,
+          "dead_zone_m": 194.0,
+          "cumulative_loss_db": 11.016,
+          "likely": "connector or mechanical splice"
+        },
+        {
+          "position_m": 10899.93,
+          "kind": "reflective",
+          "loss_db": 0.865,
+          "loss_sigma_db": 0.002,
+          "reflectance_db": -54.72,
+          "peak_height_db": 13.15,
+          "saturated": false,
+          "dead_zone_m": 194.0,
+          "cumulative_loss_db": 12.1,
+          "likely": "connector or mechanical splice"
+        },
+        {
+          "position_m": 11699.89,
+          "kind": "reflective",
+          "loss_db": 1.252,
+          "loss_sigma_db": 0.005,
+          "reflectance_db": -59.57,
+          "peak_height_db": 10.73,
+          "saturated": false,
+          "dead_zone_m": 194.0,
+          "cumulative_loss_db": 13.566,
+          "likely": "connector or mechanical splice"
+        },
+        {
+          "position_m": 12099.82,
+          "kind": "loss",
+          "loss_db": 0.084,
+          "loss_sigma_db": 0.002,
+          "reflectance_db": null,
+          "peak_height_db": null,
+          "saturated": false,
+          "dead_zone_m": 90.0,
+          "cumulative_loss_db": 13.737,
+          "likely": "fusion splice or bend"
+        },
+        {
+          "position_m": 12699.71,
+          "kind": "end",
+          "loss_db": null,
+          "loss_sigma_db": null,
+          "reflectance_db": -47.02,
+          "peak_height_db": 16.99,
+          "saturated": false,
+          "dead_zone_m": 104.0,
+          "cumulative_loss_db": 13.862,
+          "likely": "fibre end"
+        }
+      ],
+      "sections": [
+        {
+          "start_m": 404.0,
+          "end_m": 956.0,
+          "attenuation_db_km": 0.2806,
+          "sigma_db_km": 0.0041,
+          "n_samples": 265,
+          "reference_slope": false,
+          "level_start_db": 27.152
+        },
+        {
+          "start_m": 1192.0,
+          "end_m": 2850.0,
+          "attenuation_db_km": 0.2708,
+          "sigma_db_km": 0.0006,
+          "n_samples": 830,
+          "reference_slope": false,
+          "level_start_db": 26.706
+        },
+        {
+          "start_m": 2942.0,
+          "end_m": 4654.0,
+          "attenuation_db_km": 0.2699,
+          "sigma_db_km": 0.0006,
+          "n_samples": 856,
+          "reference_slope": false,
+          "level_start_db": 26.172
+        },
+        {
+          "start_m": 4892.0,
+          "end_m": 6546.0,
+          "attenuation_db_km": 0.27,
+          "sigma_db_km": 0.0006,
+          "n_samples": 828,
+          "reference_slope": false,
+          "level_start_db": 25.396
+        },
+        {
+          "start_m": 6638.0,
+          "end_m": 8354.0,
+          "attenuation_db_km": 0.27,
+          "sigma_db_km": 0.0006,
+          "n_samples": 859,
+          "reference_slope": false,
+          "level_start_db": 24.854
+        },
+        {
+          "start_m": 8592.0,
+          "end_m": 9156.0,
+          "attenuation_db_km": 0.2093,
+          "sigma_db_km": 0.0027,
+          "n_samples": 283,
+          "reference_slope": false,
+          "level_start_db": 17.32
+        },
+        {
+          "start_m": 9392.0,
+          "end_m": 10010.0,
+          "attenuation_db_km": 0.2492,
+          "sigma_db_km": 0.0028,
+          "n_samples": 309,
+          "reference_slope": false,
+          "level_start_db": 16.676
+        },
+        {
+          "start_m": 10242.0,
+          "end_m": 10854.0,
+          "attenuation_db_km": 0.2578,
+          "sigma_db_km": 0.0033,
+          "n_samples": 307,
+          "reference_slope": false,
+          "level_start_db": 15.92
+        },
+        {
+          "start_m": 11092.0,
+          "end_m": 11656.0,
+          "attenuation_db_km": 0.2675,
+          "sigma_db_km": 0.0034,
+          "n_samples": 283,
+          "reference_slope": false,
+          "level_start_db": 14.833
+        },
+        {
+          "start_m": 11892.0,
+          "end_m": 12098.0,
+          "attenuation_db_km": 0.219,
+          "sigma_db_km": 0.0162,
+          "n_samples": 104,
+          "reference_slope": false,
+          "level_start_db": 13.377
+        },
+        {
+          "start_m": 12190.0,
+          "end_m": 12648.0,
+          "attenuation_db_km": 0.2082,
+          "sigma_db_km": 0.005,
+          "n_samples": 230,
+          "reference_slope": false,
+          "level_start_db": 13.229
+        }
+      ],
+      "warnings": []
+    }
+  }
+}

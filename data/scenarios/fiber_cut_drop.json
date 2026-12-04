@@ -1,0 +1,35 @@
+{
+  "name": "fiber_cut_drop",
+  "description": "The drop cable DIST-3 is cut 1.9 km after the splitter (excavation damage). ONT-3 and everything beyond the cut disappear; the open fibre end reflects strongly.",
+  "design": "../designs/gpon_odn.json",
+  "modifications": [
+    {
+      "op": "cut_span",
+      "span": "DIST-3",
+      "at_m": 1900.0
+    }
+  ],
+  "acquisitions": [
+    {
+      "wavelength_nm": 1310.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 5101
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 5102
+    }
+  ],
+  "expected": {
+    "verdict": "FAIL",
+    "codes": [
+      "FIBRE_BREAK",
+      "MISSING_EVENT"
+    ]
+  }
+}

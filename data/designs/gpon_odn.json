@@ -1,0 +1,53 @@
+{
+  "name": "GPON-ODN-FTTH-Demo",
+  "description": "GPON optical distribution network: OLT ODF, 7.4 km feeder with splices and a manhole patch connector, 1:8 PLC splitter in the FDH with five active drops (ONT-1 to ONT-5). Distances are measured from the OTDR port; a 1000 m launch cable precedes the ODF.",
+  "launch_cable_m": 1000.0,
+  "group_index": 1.4682,
+  "root": {
+    "name": "FEEDER",
+    "length_m": 7400.0,
+    "events": [
+      {"name": "ODF-OLT",  "kind": "connector", "position_m": 0.0,    "loss_db": 0.25, "reflectance_db": -58.0},
+      {"name": "SPLICE-1", "kind": "splice",    "position_m": 1850.0, "loss_db": 0.06},
+      {"name": "CONN-MH2", "kind": "connector", "position_m": 3700.0, "loss_db": 0.25, "reflectance_db": -55.0},
+      {"name": "SPLICE-3", "kind": "splice",    "position_m": 5550.0, "loss_db": 0.07},
+      {"name": "FDH-IN",   "kind": "connector", "position_m": 7400.0, "loss_db": 0.30, "reflectance_db": -57.0}
+    ],
+    "splitter": {"name": "SPL-1", "ratio": 8, "port_offsets_db": [0.0, 0.15, -0.1, 0.25, -0.2]},
+    "children": [
+      {
+        "name": "DIST-1", "length_m": 800.0,
+        "events": [],
+        "termination": {"kind": "connector", "reflectance_db": -52.0}
+      },
+      {
+        "name": "DIST-2", "length_m": 1650.0,
+        "events": [
+          {"name": "SPLICE-D2", "kind": "splice", "position_m": 1200.0, "loss_db": 0.08}
+        ],
+        "termination": {"kind": "connector", "reflectance_db": -58.0}
+      },
+      {
+        "name": "DIST-3", "length_m": 2500.0,
+        "events": [
+          {"name": "SPLICE-D3", "kind": "splice", "position_m": 2000.0, "loss_db": 0.07}
+        ],
+        "termination": {"kind": "connector", "reflectance_db": -50.0}
+      },
+      {
+        "name": "DIST-4", "length_m": 3300.0,
+        "events": [
+          {"name": "SPLICE-D4", "kind": "splice", "position_m": 2900.0, "loss_db": 0.06}
+        ],
+        "termination": {"kind": "connector", "reflectance_db": -56.0}
+      },
+      {
+        "name": "DIST-5", "length_m": 4300.0,
+        "events": [
+          {"name": "SPLICE-D5", "kind": "splice", "position_m": 3700.0, "loss_db": 0.09}
+        ],
+        "termination": {"kind": "connector", "reflectance_db": -47.0}
+      }
+    ]
+  }
+}

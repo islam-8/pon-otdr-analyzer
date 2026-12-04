@@ -1,0 +1,101 @@
+{
+  "config": {
+    "traces": 400,
+    "seed": 2026,
+    "skipped_links": 40,
+    "wavelengths_nm": [
+      1310.0,
+      1550.0,
+      1625.0
+    ],
+    "pulse_widths_ns": [
+      500.0,
+      1000.0,
+      2000.0
+    ],
+    "sample_spacing_m": 2.0,
+    "averaging_s": 180.0,
+    "min_visible_step_db": 0.15
+  },
+  "detection": {
+    "truth_events": 3042,
+    "detected": 3042,
+    "recall_overall": 1.0,
+    "recall_by_category": {
+      "connector": 1.0,
+      "splice": 1.0,
+      "splitter cluster": 1.0,
+      "branch/link end": 1.0
+    },
+    "truth_by_category": {
+      "connector": 966,
+      "splice": 873,
+      "splitter cluster": 268,
+      "branch/link end": 935
+    },
+    "false_positives": 1,
+    "false_positives_per_trace": 0.0025
+  },
+  "by_pulse_width_ns": {
+    "500": {
+      "recall": 1.0,
+      "false_positives_per_trace": 0.0,
+      "traces": 108
+    },
+    "1000": {
+      "recall": 1.0,
+      "false_positives_per_trace": 0.0065,
+      "traces": 153
+    },
+    "2000": {
+      "recall": 1.0,
+      "false_positives_per_trace": 0.0,
+      "traces": 139
+    }
+  },
+  "position_error_m": {
+    "n": 3411,
+    "median": -0.1084,
+    "p95_abs": 1.8994,
+    "max_abs": 55.0442
+  },
+  "loss_error_db": {
+    "n": 2941,
+    "median": -0.0013,
+    "p95_abs": 0.0187,
+    "max_abs": 0.1569
+  },
+  "loss_error_db_by_category": {
+    "branch/link end": {
+      "n": 481,
+      "median": -0.0002,
+      "p95_abs": 0.005,
+      "max_abs": 0.1336
+    },
+    "connector": {
+      "n": 960,
+      "median": -0.0049,
+      "p95_abs": 0.0323,
+      "max_abs": 0.1569
+    },
+    "splice": {
+      "n": 1236,
+      "median": -0.0011,
+      "p95_abs": 0.0059,
+      "max_abs": 0.0246
+    },
+    "splitter cluster": {
+      "n": 264,
+      "median": -0.0004,
+      "p95_abs": 0.0046,
+      "max_abs": 0.0214
+    }
+  },
+  "reflectance_error_db": {
+    "n": 1890,
+    "median": -0.0383,
+    "p95_abs": 0.085,
+    "max_abs": 0.2191
+  },
+  "saturated_peaks_excluded_from_reflectance": 279
+}

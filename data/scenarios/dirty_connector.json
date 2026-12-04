@@ -1,0 +1,38 @@
+{
+  "name": "dirty_connector",
+  "description": "The manhole patch connector CONN-MH2 is contaminated: 1.4 dB insertion loss and -34 dB reflectance instead of 0.25 dB and -55 dB.",
+  "design": "../designs/gpon_odn.json",
+  "modifications": [
+    {
+      "op": "set_event",
+      "event": "CONN-MH2",
+      "set": {
+        "loss_db": 1.4,
+        "reflectance_db": -34.0
+      }
+    }
+  ],
+  "acquisitions": [
+    {
+      "wavelength_nm": 1310.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 3101
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 3102
+    }
+  ],
+  "expected": {
+    "verdict": "FAIL",
+    "codes": [
+      "CONNECTOR_LOSS",
+      "REFLECTANCE"
+    ]
+  }
+}

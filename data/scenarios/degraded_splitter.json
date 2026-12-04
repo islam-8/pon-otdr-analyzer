@@ -1,0 +1,36 @@
+{
+  "name": "degraded_splitter",
+  "description": "The 1:8 splitter in the FDH has 3.0 dB more excess loss than designed (damaged waveguide or poor pigtail splice).",
+  "design": "../designs/gpon_odn.json",
+  "modifications": [
+    {
+      "op": "set_splitter",
+      "span": "FEEDER",
+      "set": {
+        "excess_loss_db": 4.17
+      }
+    }
+  ],
+  "acquisitions": [
+    {
+      "wavelength_nm": 1310.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 6101
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 6102
+    }
+  ],
+  "expected": {
+    "verdict": "FAIL",
+    "codes": [
+      "SPLITTER_LOSS"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "aged_feeder",
+  "description": "The feeder fibre attenuates 35 percent more than designed (hydrogen or water ingress, cable stress), a distributed degradation that no single event explains.",
+  "design": "../designs/gpon_odn.json",
+  "modifications": [
+    {
+      "op": "set_attenuation",
+      "span": "FEEDER",
+      "scale": 1.35
+    }
+  ],
+  "acquisitions": [
+    {
+      "wavelength_nm": 1310.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 7101
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 7102
+    }
+  ],
+  "expected": {
+    "verdict": "FAIL",
+    "codes": [
+      "ATTENUATION"
+    ]
+  }
+}

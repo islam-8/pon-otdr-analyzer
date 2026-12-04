@@ -1,0 +1,33 @@
+{
+  "name": "baseline",
+  "description": "Healthy ODN, measured at the GPON upstream wavelength (1310 nm), the video/monitoring wavelength (1550 nm) and the in-service test wavelength (1625 nm).",
+  "design": "../designs/gpon_odn.json",
+  "modifications": [],
+  "acquisitions": [
+    {
+      "wavelength_nm": 1310.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 1101
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 1102
+    },
+    {
+      "wavelength_nm": 1625.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 1103
+    }
+  ],
+  "expected": {
+    "verdict": "PASS",
+    "codes": []
+  }
+}

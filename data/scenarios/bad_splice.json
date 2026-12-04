@@ -1,0 +1,36 @@
+{
+  "name": "bad_splice",
+  "description": "SPLICE-3 in the feeder was made badly: 0.85 dB instead of 0.07 dB.",
+  "design": "../designs/gpon_odn.json",
+  "modifications": [
+    {
+      "op": "set_event",
+      "event": "SPLICE-3",
+      "set": {
+        "loss_db": 0.85
+      }
+    }
+  ],
+  "acquisitions": [
+    {
+      "wavelength_nm": 1310.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 4101
+    },
+    {
+      "wavelength_nm": 1550.0,
+      "pulse_width_ns": 1000.0,
+      "averaging_s": 180.0,
+      "sample_spacing_m": 2.0,
+      "seed": 4102
+    }
+  ],
+  "expected": {
+    "verdict": "FAIL",
+    "codes": [
+      "SPLICE_LOSS"
+    ]
+  }
+}

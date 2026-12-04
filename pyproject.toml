@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ponotdr"
+version = "1.0.0"
+description = "OTDR trace simulation, event analysis and design-aware acceptance audit for GPON optical distribution networks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Eslam Emad Ahmed Ismail" }]
+keywords = ["OTDR", "optical fiber", "GPON", "PON", "FTTH", "telecommunications", "fault location"]
+dependencies = ["numpy>=1.22", "matplotlib>=3.5"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Telecommunications Industry",
+  "Topic :: System :: Networking",
+]
+
+[project.scripts]
+ponotdr = "ponotdr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
