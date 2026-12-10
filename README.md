@@ -1,5 +1,9 @@
 # PON-OTDR Analyzer
 
+[![CI](https://github.com/islam-8/pon-otdr-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/islam-8/pon-otdr-analyzer/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)
+
 **Design-aware OTDR trace analysis, fault localisation and acceptance audit for GPON/FTTH optical distribution networks.**
 A physics-based trace simulator, a blind event-analysis engine, a design-versus-measurement audit, a reproducible dataset and a
 Monte-Carlo benchmark. Pure Python (NumPy + Matplotlib). Every artifact is plain text: JSON designs, CSV traces, Markdown reports.
